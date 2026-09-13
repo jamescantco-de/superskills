@@ -60,7 +60,7 @@ SuperSkills translates this 40-year-old design rule into a 3-tier architecture f
 | **`quality-engineering`** | *"verify"*, *"test suite"*, *"debug this"*, *"pre-merge check"* | GateGuard investigation, TDD red-green loops, systematic root-cause debugging, and 80%+ test coverage gates. |
 | **`design-polish`** | *"polish UI"*, *"design review"*, *"make it look better"* | Design engineering: 60-30-10 colour hierarchy, 44px touch targets, physical compression states, and Apple optical glass. |
 | **`motion-engineering`** | *"animate this"*, *"add motion"*, *"page transition"* | Standardised spring physics tokens (Snappy, Smooth, Gentle), layout transitions, and reduced-motion accessibility. |
-| **`database-ops`** | *"database design"*, *"migration plan"*, *"optimize queries"* | Normalized schema design, foreign key B-Tree indexing, zero-downtime expand-contract migrations. |
+| **`database-ops`** | *"database design"*, *"migration plan"*, *"optimise queries"* | Normalised schema design, foreign key B-Tree indexing, zero-downtime expand-contract migrations. |
 | **`cloud-data-pipelines`** | *"data pipeline"*, *"BigQuery pipeline"*, *"ETL job"* | High-throughput data ingestion, BigQuery SQL partitioning/clustering, automated data quality, and Beam pipelines. |
 | **`fullstack-mobile`** | *"iOS architecture"*, *"mobile build"*, *"Swift review"* | Native iOS (SwiftUI @Observable, Swift 6.2 approachable concurrency, actor persistence) and KMP architecture. |
 | **`social-content-engine`** | *"draft social"*, *"crosspost this"*, *"publish update"* | Platform-native content adaptation (X, Bluesky, LinkedIn), British English anti-cliché voice, direct API staging. |
